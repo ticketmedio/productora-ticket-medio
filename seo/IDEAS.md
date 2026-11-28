@@ -2,6 +2,20 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 28/11/2026 (tarde)
+
+**Ejemplos (datos públicos, 28/11/2026)**
+- Cristian Plaza: «Revisé las ofertas del Black Friday: ¿cuántas eran MENTIRA?», 44.966 en 1 d, 11:54.
+- Jorge Ramos: «¡Cuidado con el Black Friday 2026! Ofertas engañosas, precios inflados y estafas», 38.667 en 21 h, 10:21.
+- OCU TV (Short): «Black Friday 2026: ¿son reales los descuentos? Solo el 35 % bajó de precio», 1.238 en 6 d, 0:59.
+
+**Ideas**
+1. **Short — «El precio tachado debe ser el más bajo de 30 días»**, 10–15 s, enlazado al largo, hoy.
+2. **Largo — «Por qué se hundió [marca española] en [N] días»** (poca competencia: 5–11 visualizaciones esta semana).
+3. **Carrusel — «6 trucos para saber si una oferta es real»**.
+
+**Mejora aplicable:** verbo de comprobación en primera persona + pregunta con cifra pendiente en el título («Revisé…, ¿cuántas…?»). (`yt_video.py`: sin picos, pocas visitas.)
+
 ## 28/11/2026 (mañana)
 
 **Ejemplos (datos públicos, 28/11/2026)**
