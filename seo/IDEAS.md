@@ -2,6 +2,20 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 29/11/2026 (tarde)
+
+**Ejemplos (datos públicos, 29/11/2026)**
+- Jorge Ramos: «¡Cuidado con el Black Friday 2026! Ofertas engañosas, precios inflados y estafas», 60.545 en 1 d, 10:21.
+- Mañanero tv: «3 Reglas antes de comprar en Black Friday y Cyber Monday», 5.710 en 2 d, 13:57.
+- avances novedades mercadona: «Mercadona Navidad 2026: 7 productos y precios que sorprenden», 19.813 en 5 d, 9:47.
+
+**Ideas**
+1. **Short — «El precio tachado debe ser el más bajo de 30 días»**, 10–15 s, enlazado al largo, hoy (Cyber Monday mañana).
+2. **Reel de Pepa — «Sobras de Nochebuena: cuántas horas aguantan»** (sin hueco de seguridad alimentaria navideña en TikTok; datos AESAN).
+3. **Largo — «Por qué quebró [marca española]»** (competencia con 5–132 visualizaciones).
+
+**Mejora aplicable:** fórmula «3 reglas antes de…» con cifra en el título. (`yt_video.py`: 403 desde la nube.)
+
 ## 29/11/2026 (mañana)
 
 **Ejemplos (datos públicos, 29/11/2026)**
