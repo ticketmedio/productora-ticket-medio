@@ -2,6 +2,20 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 29/11/2026 (mañana)
+
+**Ejemplos (datos públicos, 29/11/2026)**
+- Quién Lo Paga (~1 mil suscriptores): «¿Por Qué QUEBRÓ Justo & Bueno (y D1 No)?», 210.607 en 12 d, 7:54 (canal probablemente colombiano: sirve el patrón de título).
+- Jorge Ramos: «¡Cuidado con el Black Friday 2026!…», 53.669 en 1 d, 10:21.
+- avances novedades mercadona: «Mercadona Navidad 2026: 7 productos y precios que sorprenden», 19.555 en 4 d, 9:47.
+
+**Ideas**
+1. **Short — «El precio tachado debe ser el más bajo de 30 días»**, 10–15 s, enlazado al largo, hoy (Cyber Monday mañana).
+2. **Largo — «Por qué quebró [marca española] (y la rival no)»**: comparación con rival conocida en el título.
+3. **Carrusel — «6 trucos para saber si una oferta es real»**.
+
+**Mejora aplicable:** rival o comparación entre paréntesis en el título. (`yt_video.py`: 403 desde la nube.)
+
 ## 28/11/2026 (tarde)
 
 **Ejemplos (datos públicos, 28/11/2026)**
