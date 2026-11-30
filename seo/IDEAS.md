@@ -2,6 +2,20 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 30/11/2026 (mañana)
+
+**Ejemplos (datos públicos, 30/11/2026)**
+- Junta de Culata: «¿Qué pasó con la Mobylette?…», 12.272 en 1 d, 32:55.
+- Raíz Española (19,9 mil suscriptores): «15 Platos del MENÚ DEL DÍA… en los 70», 47 mil en 1 d.
+- ChicaGeek: «Black Friday: 7 OFERTAS que sí me han llamado LA ATENCIÓN», 57.634 en 6 d, 9:59.
+
+**Ideas**
+1. **Short — «El precio tachado debe ser el más bajo de 30 días»**, 10–15 s, enlazado al largo, hoy (Cyber Monday mañana).
+2. **Reel de Pepa — «Sobras de Nochebuena: cuántas horas aguantan»** (Consumer.es: máx. 2 días en nevera).
+3. **Largo — «Por qué quebró [marca española] en [N] días»**.
+
+**Mejora aplicable:** marca + cifra en las primeras palabras del título. (`yt_video.py`: 403 desde la nube.)
+
 ## 29/11/2026 (tarde)
 
 **Ejemplos (datos públicos, 29/11/2026)**
