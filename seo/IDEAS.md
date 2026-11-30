@@ -2,6 +2,19 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 30/11/2026 (tarde)
+
+**Ejemplos (datos públicos, 30/11/2026)**
+- Gear Geek ESP: «40 ofertas de Amazon Cyber Monday 2026 que sí valen la pena», 11.405 en 1 d, 19:27.
+- Las Cuentas de Dani: «Cómo gana dinero MERCADONA si sus precios son tan bajos», 571 en 8 d, 9:27.
+
+**Ideas**
+1. **Short — «El precio tachado debe ser el más bajo de 30 días»**, 10–15 s, enlazado al largo, antes de Cyber Monday.
+2. **Reel de Pepa — «Sobras de Navidad: cuántas horas aguantan»**.
+3. **Largo — «Por qué quebró [marca española]»** con rival en el título.
+
+**Mejora aplicable:** paradoja + marca + cifra en las primeras palabras del título. (`yt_video.py`: 403 desde la nube.)
+
 ## 30/11/2026 (mañana)
 
 **Ejemplos (datos públicos, 30/11/2026)**
