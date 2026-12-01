@@ -2,6 +2,20 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 01/12/2026 (mañana)
+
+**Ejemplos (datos públicos, 01/12/2026)**
+- Jorge Ramos: «¡Cuidado con el Black Friday 2026!…», 76.737 en 3 d, 10:21.
+- avances novedades mercadona: «Mercadona Navidad 2026: 7 productos y precios que sorprenden», 21.031 en 6 d, 9:47.
+- Bruno Peluch (6,79 mil suscriptores): historias de empresas españolas (Pescanova), miles de visualizaciones.
+
+**Ideas**
+1. **Short — «El precio tachado debe ser el más bajo de 30 días»**, 10–15 s, enlazado al largo.
+2. **Reel de Pepa — «Sobras de Nochebuena: cuántas horas aguantan»**.
+3. **Largo — «Por qué quebró [marca española] (y la rival no)»**.
+
+**Mejora aplicable:** título «marca + año + cifra + sospecha». (`yt_video.py`: 403 desde la nube.)
+
 ## 30/11/2026 (tarde)
 
 **Ejemplos (datos públicos, 30/11/2026)**
