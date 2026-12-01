@@ -2,6 +2,20 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 01/12/2026 (tarde)
+
+**Ejemplos (datos públicos, 01/12/2026)**
+- avances novedades mercadona: «Mercadona Navidad 2026: 7 productos y precios que sorprenden», 21.322 en 7 d, 9:47.
+- avances novedades mercadona: «6 productos, precios y subidas de hasta el 43%», 324 en 8 h, 5:10.
+- Pescanova «¿Por qué quebró?» (Caja Registradora): 5 visualizaciones: poca competencia.
+
+**Ideas**
+1. **Short — «El precio tachado debe ser el más bajo de 30 días»**, 10–15 s, enlazado al largo.
+2. **Reel de Pepa — «Sobras de Nochebuena: cuántas horas aguantan»** (Consumer.es: máx. 2 días en nevera).
+3. **Largo — «Por qué quebró [marca española]»** con rival en el título.
+
+**Mejora aplicable:** cifra concreta de subida («hasta el 43%») en el título.
+
 ## 01/12/2026 (mañana)
 
 **Ejemplos (datos públicos, 01/12/2026)**
