@@ -2,6 +2,20 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 02/12/2026 (tarde)
+
+**Ejemplos (datos públicos, 02/12/2026)**
+- Jorge Ramos: «¡Cuidado con el Black Friday 2026! Ofertas engañosas, precios inflados…», 79.042 en 4 d, 10:21.
+- midudev: «Ofertas de Black Friday 2026 que sí me compraría (y las que no)», 136.584 en 7 d, 28:48.
+- Bruno Peluch (6,79 mil suscriptores): «La Verdadera Historia de TOUS», 328 mil en 1 m.
+
+**Ideas**
+1. **Short — «El precio tachado debe ser el más bajo de 30 días»**, enlazado al largo.
+2. **Largo — «Por qué quebró [marca española] y su rival no»**.
+3. **Reel de Pepa — «Sobras de Nochebuena: cuántas horas aguantan»** (Too Good To Go: 10–20 % de la comida se tira).
+
+**Mejora aplicable:** cifra + sospecha al principio del título. (`yt_video.py`: sin picos.)
+
 ## 02/12/2026 (mañana)
 
 **Ejemplos (datos públicos, 02/12/2026)**
