@@ -2,6 +2,20 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 03/12/2026 (tarde)
+
+**Ejemplos (datos públicos, 03/12/2026)**
+- avances novedades mercadona: «Mercadona Navidad 2026: 7 productos y precios que sorprenden», 22.190 en 9 d, 9:47.
+- Bruno Peluch (6,79 mil suscriptores): «La Verdadera Historia de TOUS», 330 mil en 1 m.
+- Varios canales: «Lotería de Navidad: cuánto se queda Hacienda», 0–3 visualizaciones: ventana abierta.
+
+**Ideas**
+1. **Short + largo — «Lotería de Navidad: cuánto se queda Hacienda»**, con cifra y capítulos.
+2. **Largo — «El sistema que hace imposible copiar a [marca española]»**.
+3. **Reel de Pepa — «Sobras de Nochebuena: cuántas horas aguantan»**, sin pedir comentarios (hueco: los trends de TikTok de diciembre no tratan sobras).
+
+**Mejora aplicable:** cifra concreta en el título. (`yt_video.py`: sin datos desde la nube.)
+
 ## 03/12/2026 (mañana)
 
 **Ejemplos (datos públicos, 03/12/2026)**
