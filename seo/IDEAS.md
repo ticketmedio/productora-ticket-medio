@@ -2,6 +2,20 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 03/12/2026 (mañana)
+
+**Ejemplos (datos públicos, 03/12/2026)**
+- El Banquero del Pueblo: «Si te toca la LOTERÍA de Navidad, NO hagas esto con tu premio», 20.044 en 15 h, 13:54.
+- Bruno Peluch (6,79 mil suscriptores): «El sistema que hace imposible copiar a Zara», 307.051 en 4 m, 10:49.
+- Gonza & Agus: «¿España dejó de ser barata? Lo comprobamos en el supermercado», 32.037 en 10 d, 30:40.
+
+**Ideas**
+1. **Short + largo — «Lotería de Navidad: cuánto se queda Hacienda»**, con cifra y capítulos.
+2. **Largo — «El sistema que hace imposible copiar a [marca española]»**.
+3. **Reel de Pepa — «Sobras de Nochebuena: cuántas horas aguantan»**, sin pedir comentarios.
+
+**Mejora aplicable:** capítulos y cifra en el título. (`yt_video.py`: 403 en parte desde la nube.)
+
 ## 02/12/2026 (tarde)
 
 **Ejemplos (datos públicos, 02/12/2026)**
