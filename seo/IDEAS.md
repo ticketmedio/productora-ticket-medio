@@ -2,6 +2,20 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 04/12/2026 (tarde)
+
+**Ejemplos (datos públicos, 04/12/2026)**
+- El Banquero del Pueblo: «Si te Toca la LOTERÍA de Navidad, NO Hagas Esto con tu Premio», 42.447 en 2 d, 13:54.
+- Cesar ARV: «Tour panetones en supermercados Metro, Navidad 2026», 14.451 en 2 sem., 10:37.
+- Varios canales: «Lotería de Navidad: cuánto se queda Hacienda», 1 y 344 visualizaciones: ventana abierta.
+
+**Ideas**
+1. **Largo + Short — «Lotería de Navidad: cuánto se queda Hacienda»**, con ejemplo de premio y cifra en el título.
+2. **Largo — «Cesta de Navidad: Mercadona, Lidl y Carrefour, cuánto cuesta lo mismo»** (la demanda de cestas navideñas por súper existe).
+3. **Reel de Pepa — «Sobras de Nochebuena: cuántas horas aguantan»**, sin pedir comentarios; encaja con el trend de TikTok «cestas de invierno».
+
+**Mejora aplicable:** cifra y sospecha en el título y el dato fuerte en los primeros 3 s. (`yt_video.py`: sin «momentos más vistos» desde la nube.)
+
 ## 04/12/2026 (mañana)
 
 **Ejemplos (datos públicos, 04/12/2026)**
