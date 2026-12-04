@@ -2,6 +2,20 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 04/12/2026 (mañana)
+
+**Ejemplos (datos públicos, 04/12/2026)**
+- El Banquero del Pueblo: «Si te Toca la LOTERÍA de Navidad, NO Hagas Esto con tu Premio», 39.013 en 1 d, 13:54.
+- Bruno Peluch (6,8 mil suscriptores): «La Verdadera Historia de TOUS (y Su Mayor Escándalo)», 331 mil en 1 m.
+- avances novedades mercadona: «Mercadona Navidad 2026: 7 productos y precios que sorprenden», 22.404 en 9 d, 9:47.
+
+**Ideas**
+1. **Largo + Short — «Lotería de Navidad: cuánto se queda Hacienda»**, con ejemplo de premio.
+2. **Largo — «Cesta de Navidad: Mercadona, Lidl y Carrefour, cuánto cuesta lo mismo»** (comparativa de cesta; hueco en YouTube).
+3. **Reel de Pepa — «Sobras de Nochebuena: cuántas horas aguantan»**, sin pedir comentarios.
+
+**Mejora aplicable:** cifra y sospecha en el título y en los primeros 3 s. (`yt_video.py`: 403 desde la nube.)
+
 ## 03/12/2026 (tarde)
 
 **Ejemplos (datos públicos, 03/12/2026)**
