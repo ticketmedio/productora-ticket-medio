@@ -2,6 +2,20 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 05/12/2026 (mañana)
+
+**Ejemplos (datos públicos, 05/12/2026)**
+- La Cocina de Toñi: «La cena de Nochebuena entera para 6 por menos de 60 euros (Lidl, Mercadona o Carrefour)», 36.254 en 13 d, 29:47.
+- Cesta Sospechosa: «Turrones de Mercadona, Lidl, Aldi, Carrefour y Alcampo: del PEOR al MEJOR (el último es un desastre)», 24.386 en 4 sem., 18:52.
+- Economía Ilustrada: «Vivienda en España - ¿Por qué NO se puede arreglar?», 435.368 en 6 m, 10:22.
+
+**Ideas**
+1. **Largo — «Cena de Nochebuena: el súper donde sale más cara (ranking del peor al mejor)»**, comparativa de cesta con cifra.
+2. **Short + largo — «Lotería de Navidad: cuánto se queda Hacienda»** (sigue sin resultados en YouTube).
+3. **Reel de Pepa — «Sobras de Nochebuena: cuántas horas aguantan»**, con guiño latino, sin pedir comentarios.
+
+**Mejora aplicable:** formato ranking «del peor al mejor» con sospecha en el título. (`yt_video.py`: sin momentos más vistos por pocas visitas.)
+
 ## 04/12/2026 (tarde)
 
 **Ejemplos (datos públicos, 04/12/2026)**
