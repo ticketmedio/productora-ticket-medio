@@ -2,6 +2,20 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 05/12/2026 (tarde)
+
+**Ejemplos (datos públicos, 05/12/2026)**
+- Ariana Bolo Arce: «VERSUS DE TURRONES DE SUPERMERCADO 2026», 226.429 en 1 m, 14:18.
+- Cesta Sospechosa: turrones «del PEOR al MEJOR (el último es un desastre)», 24.489 en 4 sem., 18:52.
+- Elias Sweet: «Lidl vs Mercadona: ¿dónde es más barata la cena de Navidad?», 3.538 en 3 d, 15:52.
+
+**Ideas**
+1. **Largo — «Cena de Nochebuena: el súper donde sale más cara (del peor al mejor)»**.
+2. **Short + largo — «Lotería de Navidad: cuánto se queda Hacienda»** (sigue sin competencia).
+3. **Reel de Pepa — «Sobras de Nochebuena: cuántas horas aguantan»**, sin pedir comentarios.
+
+**Mejora aplicable:** ranking con sospecha en el título y cifra en los primeros 3 s. (`yt_video.py`: sin picos desde la nube.)
+
 ## 05/12/2026 (mañana)
 
 **Ejemplos (datos públicos, 05/12/2026)**
