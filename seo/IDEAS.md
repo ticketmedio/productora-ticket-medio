@@ -2,6 +2,20 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 06/12/2026 (tarde)
+
+**Ejemplos (datos públicos, 06/12/2026)**
+- Marcas Sin Filtro: turrones «del PEOR al MEJOR lo que llevan dentro», 119.290 en 13 d, 27:02.
+- Ariana Bolo Arce: «VERSUS DE TURRONES DE SUPERMERCADO 2026», 226.492 en 1 m, 14:18.
+- Europa Press: alimentos navideños +8,6 % anual (OCU), 934 en 3 d.
+
+**Ideas**
+1. **Largo — «Cena de Nochebuena: el súper donde sale más cara (del peor al mejor)»**, abriendo con la subida del 8,6 %.
+2. **Short + largo — «Lotería de Navidad: cuánto se queda Hacienda»**, antes del 22/12 (casi sin competencia).
+3. **Reel de Pepa — «Sobras de Nochebuena: cuántas horas aguantan»**, sin pedir comentarios.
+
+**Mejora aplicable:** ranking con sospecha en el título y cifra en los 3 primeros segundos. Nota: Instagram (2/12) deja sin recomendar el contenido realista con IA sin etiqueta; mantener la etiqueta. (`yt_video.py`: 403 desde la nube.)
+
 ## 06/12/2026 (mañana)
 
 **Ejemplos (datos públicos, 06/12/2026)**
