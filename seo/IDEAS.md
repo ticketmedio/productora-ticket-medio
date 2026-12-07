@@ -2,6 +2,20 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 07/12/2026 (tarde)
+
+**Ejemplos (datos públicos, 07/12/2026)**
+- El Banquero del Pueblo: «Si te Toca la LOTERÍA de Navidad, NO Hagas Esto con tu Premio», 60.426 en 5 d, 13:54.
+- avances novedades mercadona: «Mercadona Navidad 2026: 7 productos y precios que sorprenden», 24.522 en 13 d, 9:47.
+- Bruno Peluch (6,81 K suscriptores): «El Imperio Inmobiliario del Fundador de Zara», 8,5 mil.
+
+**Ideas**
+1. **Largo — «Cena de Nochebuena: el súper donde sale más cara»**, con la subida del 8,6 % en los 3 primeros segundos.
+2. **Short + largo — «Lotería de Navidad: cuánto se queda Hacienda»**, antes del 22/12.
+3. **Reel de Pepa — «Sobras de Nochebuena: cuántas horas aguantan»**, sin pedir comentarios; dato de Too Good To Go (casi 9 de cada 10 reutilizan sobras).
+
+**Mejora aplicable:** producto concreto + cifra en el título («sorprenden» rinde más que la cifra sola). (`yt_video.py`: 403 desde la nube.)
+
 ## 07/12/2026 (mañana)
 
 **Ejemplos (datos públicos, 07/12/2026)**
