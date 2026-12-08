@@ -2,6 +2,20 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 08/12/2026 (tarde)
+
+**Ejemplos (datos públicos, 08/12/2026)**
+- El Banquero del Pueblo: «Si te Toca la LOTERÍA de Navidad, NO Hagas Esto con tu Premio», 72.272 en 6 d, 13:54.
+- Don Hucha: «He comparado la cena de Navidad en Mercadona, Carrefour y Dia (gana por 38 céntimos)», 4:59, recién publicado (0 visualizaciones: la fórmula es de hoy, sin datos).
+- Al Día Viral: «Lotería de Navidad: cuánto se queda Hacienda (y el error al compartir)», 9 en 3 d (poca competencia real en el tema, solo gana el «Banquero»).
+
+**Ideas**
+1. **Short + largo — «El error al compartir un décimo que te cuesta dinero con Hacienda»**, ángulo de sospecha sobre el décimo compartido; publicar antes del 22/12 y enlazar el Short al largo.
+2. **Largo — «Cena de Nochebuena: gana por 38 céntimos»**, resultado sorprendente (diferencia mínima entre súper) en el título.
+3. **Carrusel de Pepa — «Sobras de Navidad: qué tirar y qué guardar»**, guardable; sin pedir comentarios (casi 9 de cada 10 reutilizan sobras, Too Good To Go).
+
+**Mejora aplicable:** meter la paradoja del resultado en el título («gana por X céntimos»). (`yt_video.py`: 403 desde la nube.)
+
 ## 08/12/2026 (mañana)
 
 **Ejemplos (datos públicos, 08/12/2026)**
