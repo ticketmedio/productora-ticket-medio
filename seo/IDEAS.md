@@ -2,6 +2,20 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 08/12/2026 (mañana)
+
+**Ejemplos (datos públicos, 08/12/2026)**
+- Pilar la del Super: «La cena de NOCHEBUENA para 2 con 25 € en MERCADONA», 3.496 en 14 h, 17:35.
+- María Asunción: «Compra mensual Mercadona con precios», 11.231 en 3 d, 26:42.
+- Money Lab Daily: «Precios de Navidad 2026: qué sube y qué baja (OCU)», Short 0:39, 1.582 en 3 d.
+
+**Ideas**
+1. **Largo — «Cena de Nochebuena para 2: Mercadona vs Lidl vs Carrefour»**, presupuesto cerrado en el título.
+2. **Short + largo — «Lotería de Navidad: cuánto se queda Hacienda»**, antes del 22/12.
+3. **Reel de Pepa — «Sobras de Nochebuena: cuántas horas aguantan»**, sin pedir comentarios.
+
+**Mejora aplicable:** presupuesto cerrado + producto concreto en el título. (`yt_video.py`: sin datos de ritmo.)
+
 ## 07/12/2026 (tarde)
 
 **Ejemplos (datos públicos, 07/12/2026)**
