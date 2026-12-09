@@ -2,6 +2,20 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 09/12/2026 (tarde)
+
+**Ejemplos (datos públicos, 09/12/2026)**
+- Pilar la del Super: «La cena de NOCHEBUENA para 2 con 25 € en MERCADONA», 5.089 en 2 d, 17:35.
+- Elias Sweet: «Lidl vs Mercadona: ¿Dónde es más barata la cena de Navidad?», 3.935 en 7 d.
+- Bruno Peluch (6,81 K suscriptores): «La Verdadera Historia de TOUS», 338 mil.
+
+**Ideas**
+1. **Largo + Short — «Cena de Nochebuena: el súper donde sale más cara»**, presupuesto cerrado y subida del 8,6 % (OCU) en el arranque.
+2. **Short + largo — «Lotería de Navidad: lo que Hacienda se queda»**, antes del 22/12.
+3. **Reel de Pepa — «Sobras de Nochebuena: cuántas horas aguantan»**, sin pedir comentarios.
+
+**Mejora aplicable:** presupuesto + súper + resultado en el título. (`yt_video.py`: 403 desde la nube.)
+
 ## 09/12/2026 (mañana)
 
 **Ejemplos (datos públicos, 09/12/2026)**
