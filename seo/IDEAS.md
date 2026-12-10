@@ -2,6 +2,20 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 10/12/2026 (mañana)
+
+**Ejemplos (datos públicos, 10/12/2026)**
+- Pilar la del Super: «La cena de NOCHEBUENA para 2 con 25 € en MERCADONA», 5.604 en 2 d, 17:35.
+- Chef Martín: «La Mayoría Cocina Mal los LANGOSTINOS CONGELADOS», 17.755 en 3 d, 15:14.
+- Adictos Al Trap (255 K suscriptores): «LAS GAMBAS DE NAVIDAD», Short 0:18, 1,93 M en 4 d.
+
+**Ideas**
+1. **Largo + Short — «Nochebuena para 2: Mercadona vs Lidl vs Carrefour»**, presupuesto y ganador en el título.
+2. **Short + largo — «Lotería de Navidad: lo que Hacienda se queda»**, antes del 22/12 (competencia con 13–19 visualizaciones).
+3. **Reel de Pepa — «Sobras de Nochebuena: cuántas horas aguantan»**, sin pedir comentarios.
+
+**Mejora aplicable:** gancho de «lo haces mal» y presupuesto cerrado en el título. (`yt_video.py`: 403 desde la nube.)
+
 ## 09/12/2026 (tarde)
 
 **Ejemplos (datos públicos, 09/12/2026)**
