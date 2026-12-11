@@ -2,6 +2,20 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 11/12/2026 (mañana)
+
+**Ejemplos (datos públicos, 11/12/2026)**
+- Pilar la del Super: «La cena de NOCHEBUENA para 2 con 25 € en MERCADONA», 5.692 en 3 d, 17:35.
+- La Cocina de Toñi: «La cena de Nochebuena entera para 6 por menos de 60 €», 36.722 en 2 sem., 29:47.
+- El Banquero del Pueblo: «Si te toca la Lotería de Navidad, NO hagas esto con tu premio», 98.484 en 8 d.
+
+**Ideas**
+1. **Largo + Short — «Nochebuena para 2: Mercadona vs Lidl vs Carrefour, quién gana»**, presupuesto y resultado en el título.
+2. **Short + largo — «Lotería de Navidad: lo que Hacienda se queda y el error al compartir»**, antes del 22/12.
+3. **Reel de Pepa — «Sobras de Nochebuena: cuántas horas aguantan»**, sin pedir comentarios.
+
+**Mejora aplicable:** gancho de «no hagas esto» con presupuesto cerrado en el título. (`yt_video.py`: sin momentos, pocas visitas.)
+
 ## 10/12/2026 (tarde)
 
 **Ejemplos (datos públicos, 10/12/2026)**
