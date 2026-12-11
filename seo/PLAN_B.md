@@ -31,3 +31,6 @@ Sin estadísticas privadas de Pepa el orden no cambia. Canal de Ticket Medio: 10
 
 ## Revisión 04/12/2026 (viernes, tarde)
 Sin estadísticas privadas de Pepa el orden no cambia. Canal de Ticket Medio: último largo (Cepsa) en 0 visualizaciones; «súper más barato» en 5. Opción 1 sigue primera: el tema de Navidad (lotería, cestas) da hueco en Shorts/largos de economía y el trend de TikTok «cestas de invierno» encaja con la opción 2.
+
+## Revisión 11/12/2026 (viernes, tarde)
+Sin estadísticas privadas de Pepa el orden no cambia. Canal de Ticket Medio: 11 suscriptores; el largo de Lotería recién subido en 0. Opción 1 sigue primera (Nochebuena/Lotería con hueco: Toñi 36.737, competencia en Lotería 0–263); la opción 2 gana apoyo con la noticia de sobras de Navidad (The Objective, 8/12).

@@ -2,6 +2,20 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 11/12/2026 (tarde)
+
+**Ejemplos (datos públicos, 11/12/2026)**
+- La Cocina de Toñi: «La cena de Nochebuena entera para 6 por menos de 60 €», 36.737 en 2 sem., 29:47.
+- Elias Sweet: «Lidl vs Mercadona: ¿Dónde es más barata la cena de Navidad?», 3.986 en 9 d.
+- Grandes Números: «Lotería de Navidad: por qué Hacienda siempre gana», 0 visualizaciones (recién subido), 16:58.
+
+**Ideas**
+1. **Largo + Short — «Nochebuena para 2: Mercadona vs Lidl vs Carrefour, quién gana»**, presupuesto y resultado en el título.
+2. **Short + largo — «Lotería de Navidad: lo que Hacienda se queda»**, antes del 22/12.
+3. **Reel de Pepa — «Sobras de Nochebuena: cuántas horas aguantan»**, con la noticia de The Objective (8/12) como gancho; sin pedir comentarios.
+
+**Mejora aplicable:** Short de 10–15 s enlazado al largo con «Vídeo relacionado». (`yt_video.py`: solo storyboard, sin momentos.)
+
 ## 11/12/2026 (mañana)
 
 **Ejemplos (datos públicos, 11/12/2026)**
