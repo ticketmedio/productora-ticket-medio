@@ -2,6 +2,20 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 12/12/2026 (tarde)
+
+**Ejemplos (datos públicos, 12/12/2026)**
+- Ariana Bolo Arce: «Versus de turrones de supermercado 2026», 226.877 en 1 m, 14:18.
+- Pilar la del Super: «La cena de NOCHEBUENA para 2 con 25 € en MERCADONA», 5.934 en 5 d, 17:35.
+- Bruno Peluch (6,81 K suscriptores): «El Imperio Inmobiliario del Fundador de Zara», 8,6 mil.
+
+**Ideas**
+1. **Largo + Short — «Nochebuena para 2: Mercadona vs Lidl vs Carrefour»**, presupuesto y ganador en el título.
+2. **Short + largo — «Lotería de Navidad: lo que Hacienda se queda»**, antes del 22/12.
+3. **Reel de Pepa — «Sobras de Nochebuena: cuántas horas aguantan»** (AESAN/Consumer: 2 h, 74 °C), sin pedir comentarios.
+
+**Mejora aplicable:** título «versus + cifra + año». (`yt_video.py`: bloqueado desde la nube.)
+
 ## 12/12/2026 (mañana)
 
 **Ejemplos (datos públicos, 12/12/2026)**
