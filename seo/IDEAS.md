@@ -2,6 +2,20 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 13/12/2026 (mañana)
+
+**Ejemplos (datos públicos, 13/12/2026)**
+- Dani Dominguez Quant (15,9 K suscriptores): «Matemático Explica la ESTAFA de la Loteria», 69 mil en 2 d, 9:39.
+- El Banquero del Pueblo: «Si te Toca la LOTERÍA de Navidad, NO Hagas Esto con tu Premio», 121.924 en 10 d, 13:54.
+- Pilar la del Super: «La cena de NOCHEBUENA para 2 con 25 € en MERCADONA», 5.993 en 5 d, 17:35.
+
+**Ideas**
+1. **Largo + Short — «Lotería de Navidad: la estafa que no te cuentan y lo que se queda Hacienda»**, ángulo matemático y cifra del Gordo; antes del 22/12.
+2. **Largo + Short — «Nochebuena para 2: Mercadona vs Lidl vs Carrefour»**, presupuesto y ganador en el título.
+3. **Reel de Pepa — «Sobras de Nochebuena: cuántas horas aguantan»**, sin pedir comentarios.
+
+**Mejora aplicable:** título de paradoja o sospecha («estafa», «no hagas esto») con cifra. (`yt_video.py`: 403 desde la nube.)
+
 ## 12/12/2026 (tarde)
 
 **Ejemplos (datos públicos, 12/12/2026)**
