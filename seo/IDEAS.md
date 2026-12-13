@@ -2,6 +2,20 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 13/12/2026 (tarde)
+
+**Ejemplos (datos públicos, 13/12/2026)**
+- El Banquero del Pueblo: «Si te Toca la LOTERÍA de Navidad, NO Hagas Esto con tu Premio», 130.028 en 11 d, 13:54.
+- Ariana Bolo Arce: «Versus de turrones de supermercado 2026», 226.949 en 2 m, 14:18.
+- eitb: «Hacienda, la que más tajada se ha vuelto a llevar en la Lotería de Navidad», 28.654, 1:51.
+
+**Ideas**
+1. **Largo + Short — «Nochebuena para 2: Mercadona vs Lidl vs Carrefour»**, presupuesto y ganador en el título.
+2. **Short enlazado al largo de lotería — «Lo que Hacienda se queda de tu Gordo»**, 10–15 s, antes del 22/12.
+3. **Reel de Pepa — «Sobras de Nochebuena: cuántas horas aguantan»**, sin pedir comentarios.
+
+**Mejora aplicable:** título «versus + cifra + año» o «no hagas esto». (`yt_video.py`: 403 desde la nube.)
+
 ## 13/12/2026 (mañana)
 
 **Ejemplos (datos públicos, 13/12/2026)**
