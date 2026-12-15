@@ -2,6 +2,20 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 15/12/2026 (tarde)
+
+**Ejemplos (datos públicos, 15/12/2026)**
+- El Banquero del Pueblo: «Si te Toca la LOTERÍA de Navidad, NO Hagas Esto con tu Premio», 156.693 en 13 d, 13:54.
+- Ariana Bolo Arce: «Versus de turrones de supermercado 2026», 227.057 en 2 m, 14:18.
+- UnoTV: «Cena de Navidad 2026: suben precios de insumos», 19.979 en 4 d.
+
+**Ideas**
+1. **Largo + Short — «Lo que Hacienda se queda de tu Gordo»**, antes del 22/12.
+2. **Largo — «Nochebuena para 2: Mercadona vs Lidl vs Carrefour»**.
+3. **Reel de Pepa — «El truco del frasco al vacío que no debes hacer»**, sin pedir comentarios.
+
+**Mejora aplicable:** título «no hagas esto» o versus + cifra + año. (`yt_video.py`: 403 desde la nube.)
+
 ## 15/12/2026 (mañana)
 
 **Ejemplos (datos públicos, 15/12/2026)**
