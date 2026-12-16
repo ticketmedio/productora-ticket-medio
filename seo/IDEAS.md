@@ -2,6 +2,19 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 16/12/2026 (mañana)
+
+**Ejemplos (datos públicos, 16/12/2026)**
+- El Banquero del Pueblo: «Si te Toca la LOTERÍA de Navidad, NO Hagas Esto con tu Premio», 164.188 en 13 d, 13:54.
+- La Cocina de Toñi: «LA CENA DE NOCHEBUENA Entera para 6 por Menos de 60 Euros (Lidl, Mercadona o Carrefour)», 37.059 en 3 sem, 29:47.
+- Bruno Peluch (canal pequeño): Cabify vs Uber, ~1,2 mil en 4 d.
+
+**Ideas**
+1. **Largo + Short — «Lo que Hacienda se queda de tu Gordo»**, antes del 22/12.
+2. **Largo — «Nochebuena para 2: Mercadona vs Lidl vs Carrefour»**, precio y ganador en el título.
+3. **Reel de Pepa — «Sobras de Nochebuena: cuántas horas aguantan»**, sin pedir comentarios; verificar cifras en aesan.gob.es.
+
+**Mejora aplicable:** título «no hagas esto» o versus + cifra. (`yt_video.py`: 403 desde la nube.)
 ## 15/12/2026 (tarde)
 
 **Ejemplos (datos públicos, 15/12/2026)**
