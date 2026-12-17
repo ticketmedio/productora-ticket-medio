@@ -2,6 +2,20 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 17/12/2026 (tarde)
+
+**Ejemplos (datos públicos, 17/12/2026)**
+- Peldanyos: «Pruebo TODOS los Turrones del Mercadona», 421.528.
+- ChicoGamerr: «Probé TODOS los turrones de MERCADONA… y SOLO UNO ganó», 67.113 en 4 d, 11:35.
+- ControlaFacturas: Short «Gordo de Navidad entre cuatro: ¿cuánto se queda Hacienda?», 515 en 1 h; largos de Desgrano (27) y Sueldo Normal (10): hueco.
+
+**Ideas**
+1. **Largo + Short — «Lo que Hacienda se queda de tu Gordo»**, antes del 22/12.
+2. **Largo — «Nochebuena para 2: Mercadona vs Lidl vs Carrefour»**.
+3. **Reel de Pepa — «Sobras de Nochebuena: cuántas horas aguantan»**, sin pedir comentarios.
+
+**Mejora aplicable:** título con veredicto («solo uno ganó») + marca + año. (`yt_video.py` no ejecutado: 403 desde la nube.)
+
 ## 17/12/2026 (mañana)
 
 **Ejemplos (datos públicos, 17/12/2026)**
