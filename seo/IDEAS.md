@@ -2,6 +2,20 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 17/12/2026 (mañana)
+
+**Ejemplos (datos públicos, 17/12/2026)**
+- El Banquero del Pueblo: «Si te Toca la LOTERÍA de Navidad, NO Hagas Esto con tu Premio», 176.320 en 2 sem., 13:54.
+- Detrás de la Etiqueta: «12 Turrones que Conviene EVITAR esta Navidad de 2026 y 4 que sí merecen la pena», 28.900, 31:15.
+- Dinero en Datos / El Cuentacéntimos (canales pequeños): Hacienda y lotería, 14 y 11 visualizaciones: hueco.
+
+**Ideas**
+1. **Largo + Short — «Lo que Hacienda se queda de tu Gordo»**, antes del 22/12.
+2. **Largo — «Nochebuena para 2: Mercadona vs Lidl vs Carrefour»**, ganador y precio en el título.
+3. **Reel de Pepa — «Sobras de Nochebuena: cuántas horas aguantan»**, sin pedir comentarios.
+
+**Mejora aplicable:** título «no hagas esto» o «evitar» + cifra + año. (`yt_video.py`: 403 desde la nube.)
+
 ## 16/12/2026 (tarde)
 
 **Ejemplos (datos públicos, 16/12/2026)**
