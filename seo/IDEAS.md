@@ -2,6 +2,20 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 18/12/2026 (tarde)
+
+**Ejemplos (datos públicos, 18/12/2026)**
+- Marta Pam: «Las doce uvas», 623.657, 1:20 (clásico de temporada).
+- Rincón de Cuentas: «12 productos que Mercadona borró en SILENCIO en 2026», 802, 27:10; Tiquet Caducado: «Dia o Mercadona: la diferencia NO es la que crees», 420.
+- Uvas +37 % (Lidl 1,99 a 2,99 €): 15 visualizaciones; Hacienda y Gordo: 10–97 (Desgrano 34, Tus Impuestos Claros 97): hueco.
+
+**Ideas**
+1. **Largo + Short — «Lo que Hacienda se queda de tu Gordo»**, antes del 22/12.
+2. **Short — «Las uvas de Nochevieja suben un 37 %»**, cifra + marca + año.
+3. **Reel de Pepa — «Sobras de Nochebuena: cuántas horas aguantan»**, sin pedir comentarios; verificar 70 °C/2 min en AESAN.
+
+**Mejora aplicable:** título con cifra + marca + veredicto. (`yt_video.py`: 403 desde la nube.)
+
 ## 18/12/2026 (mañana)
 
 **Ejemplos (datos públicos, 18/12/2026)**

@@ -34,3 +34,6 @@ Sin estadísticas privadas de Pepa el orden no cambia. Canal de Ticket Medio: ú
 
 ## Revisión 11/12/2026 (viernes, tarde)
 Sin estadísticas privadas de Pepa el orden no cambia. Canal de Ticket Medio: 11 suscriptores; el largo de Lotería recién subido en 0. Opción 1 sigue primera (Nochebuena/Lotería con hueco: Toñi 36.737, competencia en Lotería 0–263); la opción 2 gana apoyo con la noticia de sobras de Navidad (The Objective, 8/12).
+
+## Revisión 18/12/2026 (viernes, tarde)
+Sin estadísticas privadas de Pepa el orden no cambia. Canal de Ticket Medio: largo de Lotería en 15 visualizaciones. Opción 1 sigue primera (Hacienda/Gordo y uvas +37 % con hueco: 10–97 visualizaciones); la opción 2 (sobras de Navidad) gana apoyo con The Objective (8/12) y Vanguardia (18/12).
