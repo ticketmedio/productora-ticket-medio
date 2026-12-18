@@ -2,6 +2,20 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 18/12/2026 (mañana)
+
+**Ejemplos (datos públicos, 18/12/2026)**
+- UnoTV: «Cena de Navidad 2026: suben precios de insumos», 20.800 en 6 d, 3:07.
+- La Cocina de Toñi: «La cena de Nochebuena entera para 6 por menos de 60 euros», 37.140 en 3 sem.
+- Don Hucha (canal pequeño): Mercadona vs Carrefour vs Dia, 23: hueco. Hacienda y Gordo: recientes con 10 visitas.
+
+**Ideas**
+1. **Largo + Short — «Lo que Hacienda se queda de tu Gordo»**, antes del 22/12.
+2. **Largo/carrusel — «La cena de Navidad: lo que ha subido»**, cesta de 10 productos y veredicto en el título.
+3. **Reel de Pepa — «Sobras de Nochebuena»** y después Nochevieja/uvas; sin pedir comentarios.
+
+**Mejora aplicable:** título con cifra + veredicto + año. (`yt_video.py`: 403 desde la nube.)
+
 ## 17/12/2026 (tarde)
 
 **Ejemplos (datos públicos, 17/12/2026)**
