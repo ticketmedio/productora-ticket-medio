@@ -2,6 +2,20 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 19/12/2026 (tarde)
+
+**Ejemplos (datos públicos, 19/12/2026)**
+- El Banquero del Pueblo: «Si te Toca la LOTERÍA de Navidad, NO Hagas Esto con tu Premio», 196.444, 13:54.
+- Las Recetas de Benedicta: «Con 25 € hago la CENA de NOCHEBUENA para 6», 4.268 en 5 d; Lahistorioteca (Short 0:32): Hacienda y 20 % del premio, 1.004 en 4 h.
+- Sobras de Nochebuena: mejores vídeos entre 163 y 1.672 visualizaciones: hueco.
+
+**Ideas**
+1. **Largo + Short — «Lo que Hacienda se queda de tu Gordo»**, antes del 22/12.
+2. **Reel de Pepa — «Sobras de Nochebuena: cuántas horas aguantan»**, verificar en AESAN, sin pedir comentarios.
+3. **Largo — «Nochebuena para 6: Mercadona vs Lidl vs Carrefour»**, cifra cerrada y ganador en el título.
+
+**Mejora aplicable:** título de prohibición o veredicto + cifra + año. (`yt_video.py`: 403 desde la nube.)
+
 ## 19/12/2026 (mañana)
 
 **Ejemplos (datos públicos, 19/12/2026)**
