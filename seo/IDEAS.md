@@ -2,6 +2,20 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 19/12/2026 (mañana)
+
+**Ejemplos (datos públicos, 19/12/2026)**
+- El Banquero del Pueblo: «Si te Toca la LOTERÍA de Navidad, NO Hagas Esto con tu Premio», 192.649, 13:54.
+- avances novedades mercadona: «Mercadona Navidad 2026: 7 productos y precios que sorprenden», 26.595, 9:47; Munchydos, «Probamos TODAS las NOVEDADES de NAVIDAD de MERCADONA», 18.999, 41:05.
+- Letra Pequeña Negocio: «Hacienda se queda 72.000 € de tu Gordo», 29: hueco.
+
+**Ideas**
+1. **Largo + Short — «Lo que Hacienda se queda de tu Gordo»**, antes del 22/12.
+2. **Largo — «Nochebuena: Mercadona vs Lidl vs Carrefour»**, ganador y precio en el título.
+3. **Reel de Pepa — «Sobras de Nochebuena: cuántas horas aguantan»**, sin pedir comentarios; verificar en AESAN. Comprobar si Pepa 3D necesita etiqueta de IA.
+
+**Mejora aplicable:** título de prohibición o veredicto + cifra + año. (`yt_video.py`: 403 desde la nube.)
+
 ## 18/12/2026 (tarde)
 
 **Ejemplos (datos públicos, 18/12/2026)**
