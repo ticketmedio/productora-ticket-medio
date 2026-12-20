@@ -2,6 +2,20 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 20/12/2026 (tarde)
+
+**Ejemplos (datos públicos, 20/12/2026)**
+- avances novedades mercadona: «Los 6 Roscones de Reyes 2026-2027 ¿Cuál merece la pena?», 1.762, 6:09.
+- UnoTV: «Cena de Navidad 2026: suben precios», 20.986, 3:07 (México).
+- Hacienda y Gordo en España: 29–86 visualizaciones: hueco.
+
+**Ideas**
+1. **Largo — «Roscón de Reyes: Mercadona vs Lidl vs Carrefour»**, ganador y precio en el título.
+2. **Carrusel de Pepa — «Sobras de Nochebuena: cuántas horas aguantan»** (los carruseles se guardan más); sin pedir comentarios.
+3. **Short + largo — «Lo que Hacienda se queda de tu Gordo»**, antes del 22/12.
+
+**Mejora aplicable:** comparativa con veredicto en el título. (`yt_video.py`: 403 desde la nube.)
+
 ## 20/12/2026 (mañana)
 
 **Ejemplos (datos públicos, 20/12/2026)**
