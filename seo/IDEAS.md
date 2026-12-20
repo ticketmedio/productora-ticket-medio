@@ -2,6 +2,20 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 20/12/2026 (mañana)
+
+**Ejemplos (datos públicos, 20/12/2026)**
+- Erpi Explica: «Te toca el Gordo: ¿cuánto se queda Hacienda?», 751, 0:23; De Bruto a Neto, 726, 0:42.
+- La Cocina de Toñi: Nochebuena para 6 por menos de 60 €, 37.140; Mercadona Navidad 2026, 26.712.
+- Vídeos largos de Hacienda y Gordo: 1–32 visualizaciones.
+
+**Ideas**
+1. **Short + largo — «Lo que Hacienda se queda de tu Gordo»**, antes del 22/12.
+2. **Largo — «Nochebuena para 6: Mercadona vs Lidl vs Carrefour»**, ganador en el título.
+3. **Reel de Pepa — «Sobras de Nochebuena: cuántas horas aguantan»**, sin pedir comentarios.
+
+**Mejora aplicable:** Short de 20–45 s con cifra + veredicto. (`yt_video.py`: 403 desde la nube.)
+
 ## 19/12/2026 (tarde)
 
 **Ejemplos (datos públicos, 19/12/2026)**
