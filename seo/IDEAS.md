@@ -2,6 +2,20 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 21/12/2026 (mañana)
+
+**Ejemplos (datos públicos, 21/12/2026)**
+- El Banquero del Pueblo: «Si te Toca la LOTERÍA de Navidad, NO Hagas Esto con tu Premio», 209.991, 13:54.
+- Paramalia Business: «Cena navideña 2026: el mismo carrito en 3 supermercados», 1.138 en 2 d, 9:46.
+- Pulsa Start España: Hacienda y Gordo (72.000 €), 61 en 16 h, 1:18; EconoCafé, 343 en 1 mes.
+
+**Ideas**
+1. **Short + largo — «Lo que Hacienda se queda de tu Gordo»**, antes del sorteo (22/12).
+2. **Largo — «Cena de Navidad: el mismo carrito en Mercadona, Lidl y Carrefour»**, ganador y precio en el título.
+3. **Reel de Pepa — «Sobras de Nochebuena: cuántas horas aguantan»**, verificar en AESAN, sin pedir comentarios.
+
+**Mejora aplicable:** veredicto o prohibición + cifra + año en el título. (`yt_video.py`: 403 desde la nube.)
+
 ## 20/12/2026 (tarde)
 
 **Ejemplos (datos públicos, 20/12/2026)**
