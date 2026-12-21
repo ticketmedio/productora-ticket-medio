@@ -2,6 +2,20 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 21/12/2026 (tarde)
+
+**Ejemplos (datos públicos, 21/12/2026)**
+- Luis Mi Negocios: «Prepara TU BOLSILLO para una RECESIÓN en 2027», 720.247, 15:34.
+- Sonia Lopesan: compras Navidad Lidl/Carrefour/Mercadona, 5.119 en 7 d, 13:57; Marc Vidal: dinero programable 2027, 361.549.
+- Hacienda y Gordo: nuevos vídeos de 1–8 visualizaciones: hueco.
+
+**Ideas**
+1. **Largo — «Lo que cambia en tu bolsillo en 2027»**, fuentes oficiales, para publicar la última semana de diciembre.
+2. **Largo — «Cena de Navidad: el mismo carrito en 3 supermercados»**, ganador y precio en el título.
+3. **Short — «Lo que Hacienda se queda de tu premio»**, 10–15 s, enlazado al largo.
+
+**Mejora aplicable:** año 2027 + cifra + consecuencia personal en el título. (`yt_video.py`: 403 desde la nube.)
+
 ## 21/12/2026 (mañana)
 
 **Ejemplos (datos públicos, 21/12/2026)**
