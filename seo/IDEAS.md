@@ -2,6 +2,20 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 22/12/2026 (tarde)
+
+**Ejemplos (datos públicos, 22/12/2026)**
+- Detrás de la Etiqueta: «10 roscones de supermercado comparados del peor al mejor según su etiqueta», 465.364, 31:21; Ultramarinos Manolo, 20.041 en 1 día.
+- RTVE y AS: Gordo 11076, 44.000–46.000 en horas; El Décimo, Hacienda y premio, 92.
+- Cena de Navidad en varios súpers: 16–1.399 visualizaciones: hueco.
+
+**Ideas**
+1. **Largo — «Roscones del súper del peor al mejor 2027»**, veredicto y precio en el título.
+2. **Short + largo — «Lo que Hacienda se queda de tu Gordo»**, ya con el número 11076.
+3. **Reel de Pepa — «Sobras de Nochebuena: cuántas horas aguantan»**, fuente Consumer/AESAN, sin pedir comentarios.
+
+**Mejora aplicable:** ranking «del peor al mejor» + producto + año en el título. (`yt_video.py`: 403 desde la nube.)
+
 ## 22/12/2026 (mañana)
 
 **Ejemplos (datos públicos, 22/12/2026)**
