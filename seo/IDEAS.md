@@ -2,6 +2,20 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 22/12/2026 (mañana)
+
+**Ejemplos (datos públicos, 22/12/2026)**
+- Desgrano: «¿Cuánto se queda Hacienda del Gordo? … con calculadora», 44, 9:35; The News Spain: Lotería, 27, 8:09.
+- Lana Sin Rollo: enero 2027, gastos que llegan juntos, 114; cuesta de enero 2027 de otros canales, 0–7.
+- Haciendo la Compra: folleto Carrefour Navidad, 2.086 en 18 h, 4:04.
+
+**Ideas**
+1. **Short + largo — «Lo que Hacienda se queda de tu Gordo»**, hoy es el sorteo (última ocasión).
+2. **Largo — «Cuesta de enero 2027: los pagos que te caen juntos»**, cifras oficiales y fechas.
+3. **Largo — «Roscón de Reyes 2027: cuánto ha subido»**, con base en Facua (+6,8 % de media, Mercadona +9,7 % el año pasado) y precios actuales.
+
+**Mejora aplicable:** año 2027 + cifra + consecuencia personal en el título. (`yt_video.py`: sin datos por poco volumen.)
+
 ## 21/12/2026 (tarde)
 
 **Ejemplos (datos públicos, 21/12/2026)**
