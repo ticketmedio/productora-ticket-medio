@@ -2,6 +2,20 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 23/12/2026 (mañana)
+
+**Ejemplos (datos públicos, 23/12/2026)**
+- Detrás de la Etiqueta: roscones del súper del peor al mejor, 471.647, 31:21; Ultramarinos Manolo, 32.647 en 1 día.
+- RTVE/AS: Gordo 11076, 65.878–66.598 en 16–18 h; EL ESPAÑOL «cuánto se queda Hacienda», 299.
+- Dinero Claro: cuesta de enero 2027 plan de 4 semanas, 8 en 5 d (título sin gancho).
+
+**Ideas**
+1. **Largo — «Roscones del súper del peor al mejor 2027»**, precio y veredicto.
+2. **Short + largo — «Lo que Hacienda se queda de tu Gordo»**, con 11076.
+3. **Reel de Pepa — «Sobras de Nochebuena: cuántas horas aguantan»**, fuente AESAN, sin pedir comentarios.
+
+**Mejora aplicable:** ranking + producto + año en el título. (`yt_video.py`: 403 desde la nube.)
+
 ## 22/12/2026 (tarde)
 
 **Ejemplos (datos públicos, 22/12/2026)**
