@@ -2,6 +2,20 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 23/12/2026 (tarde)
+
+**Ejemplos (datos públicos, 23/12/2026)**
+- Detrás de la Etiqueta: roscones del súper del peor al mejor, 474.103, 31:21; Waypop: 50 h con productos deluxe de Navidad de Lidl, 8.987 en 23 h.
+- Promesa Cumplida: nómina enero 2027 con 1.221/1.500/2.000 €, 2.658 en 6 d; RTVE Gordo 11076, 72.039.
+- Too Good To Go: 8 de cada 10 españoles sirven sobras en Navidad.
+
+**Ideas**
+1. **Largo — «Roscones del súper del peor al mejor 2027»**, precio por kilo y veredicto.
+2. **Short + largo — «Tu nómina de enero 2027: cuánto cambia»**, con tres sueldos concretos.
+3. **Reel de Pepa — «Sobras de Nochebuena: cuántas horas aguantan»**, AESAN, sin pedir comentarios, guiño latino (verano en Argentina/Paraguay).
+
+**Mejora aplicable:** cifras concretas de sueldo o precio en el título. (`yt_video.py`: 403 desde la nube.)
+
 ## 23/12/2026 (mañana)
 
 **Ejemplos (datos públicos, 23/12/2026)**
