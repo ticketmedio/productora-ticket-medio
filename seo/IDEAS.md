@@ -2,6 +2,19 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 24/12/2026 (tarde)
+
+**Ejemplos (datos públicos, 24/12/2026)**
+- Detrás de la Etiqueta: 10 roscones del peor al mejor, 479.761, 31:21; Ultramarinos Manolo, 41.572; Alimentos al descubierto, 1.475 en 6 d.
+- Cuesta de enero 2027: Grupo Fórmula 22.140 en 15 h; en España, vídeos con 0–8 visitas. Cena de Navidad: NMás 80.115 en 2 d.
+
+**Ideas**
+1. **Largo — «Roscones del súper del peor al mejor 2027»** (antes del 5/1).
+2. **Short + largo — «Tu nómina de enero 2027»**, tres sueldos.
+3. **Reel de Pepa — «Sobras de Nochebuena»**, AESAN 2 h / 1 h con calor, sin pedir comentarios.
+
+**Mejora aplicable:** capítulos como ranking Nº10…Nº1 y cifra + producto + año en el título.
+
 ## 24/12/2026 (mañana)
 
 **Ejemplos (datos públicos, 24/12/2026)**
