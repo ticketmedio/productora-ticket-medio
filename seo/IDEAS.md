@@ -2,6 +2,20 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 24/12/2026 (mañana)
+
+**Ejemplos (datos públicos, 24/12/2026)**
+- MelaAhorro: 10 roscones de súper del mejor al peor, 1.487 en 2 d, 24:01; OCU: 5 errores al comprar roscón, 824 en 20 h, 1:10.
+- El Tablero Abierto: lo que cambia en 2027 (pensiones, SMI, nómina), 17.866 en 3 d; Promesa Cumplida: nómina con 1.221/1.500/2.000 €, 2.667.
+- Prensa: AESAN sobras de Nochebuena (2 h, 5 °C, 70 °C).
+
+**Ideas**
+1. **Largo — «Roscones del súper del peor al mejor 2027»** (plazo hasta el 5/1).
+2. **Short + largo — «Tu nómina de enero 2027»** con tres sueldos.
+3. **Reel de Pepa — «Sobras de Nochebuena»**, guiño latino sin pedir comentarios.
+
+**Mejora aplicable:** cifra + producto + año en el título; Short de 1 min con «errores al comprar» (formato OCU). (`yt_video.py`: sin visitas desde la nube.)
+
 ## 23/12/2026 (tarde)
 
 **Ejemplos (datos públicos, 23/12/2026)**
