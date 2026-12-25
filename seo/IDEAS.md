@@ -2,6 +2,19 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 25/12/2026 (mañana)
+
+**Ejemplos (datos públicos, 25/12/2026)**
+- Detrás de la Etiqueta: 10 roscones del peor al mejor, 481.834, 31:21; «10 cosas para que un 2027 más caro no me sorprenda», 30.842; presupuesto enero 2027, 10.269.
+- Prensa: AESAN y medios latinos sobre sobras (2 h, 74 °C, arroz 24 h).
+
+**Ideas**
+1. **Largo — «Roscones del súper del peor al mejor 2027»** (antes del 5/1).
+2. **Short + largo — «Tu nómina de enero 2027»**, tres sueldos.
+3. **Reel de Pepa — «Sobras de Nochebuena»**, sin pedir comentarios.
+
+**Mejora aplicable:** título con cifra + año + miedo concreto; evitar títulos informativos sin cifra (0–2 visitas).
+
 ## 24/12/2026 (tarde)
 
 **Ejemplos (datos públicos, 24/12/2026)**
