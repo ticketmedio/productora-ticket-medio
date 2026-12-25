@@ -2,6 +2,20 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 25/12/2026 (tarde)
+
+**Ejemplos (datos públicos, 25/12/2026)**
+- NiRegalado: 12 roscones del peor al mejor según la OCU, 3.405 en 2 d, 9:20; Detrás de la Etiqueta, 483.091.
+- VETERINARIO GRATIS: sobras de Navidad, 12.141 en 1 d (8:32); Jose Horcas, Short de 30 s, 1.303.
+- El Economista: cuesta de enero 2027, 2.289 en 19 h.
+
+**Ideas**
+1. **Largo — «Roscones del súper del peor al mejor 2027»** (antes del 5/1).
+2. **Short + largo — «Tu nómina de enero 2027»**.
+3. **Reel de Pepa — «Sobras de Nochebuena»**, sin pedir comentarios.
+
+**Mejora aplicable:** título con cifra + producto + año; Shorts de 30 s para «cuánto duran».
+
 ## 25/12/2026 (mañana)
 
 **Ejemplos (datos públicos, 25/12/2026)**

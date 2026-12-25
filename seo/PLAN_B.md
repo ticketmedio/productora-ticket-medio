@@ -37,3 +37,6 @@ Sin estadísticas privadas de Pepa el orden no cambia. Canal de Ticket Medio: 11
 
 ## Revisión 18/12/2026 (viernes, tarde)
 Sin estadísticas privadas de Pepa el orden no cambia. Canal de Ticket Medio: largo de Lotería en 15 visualizaciones. Opción 1 sigue primera (Hacienda/Gordo y uvas +37 % con hueco: 10–97 visualizaciones); la opción 2 (sobras de Navidad) gana apoyo con The Objective (8/12) y Vanguardia (18/12).
+
+## Revisión 25/12/2026 (viernes, tarde)
+Sin estadísticas privadas de Pepa el orden no cambia. Canal de Ticket Medio: largo de Lotería en 29 visualizaciones. Opción 1 sigue primera (roscones 483 mil, hueco en cuesta de enero); la opción 2 gana apoyo con sobras de Navidad (12.141 y 1.303 visualizaciones).
