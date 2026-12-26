@@ -2,6 +2,19 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 26/12/2026 (tarde)
+
+**Ejemplos (datos públicos, 26/12/2026)**
+- NiRegalado: 12 roscones según la OCU, 79.754 en 3 d (9:20); ChicoGamerr: roscones de Mercadona, 25.034 en 1 d; VETERINARIO GRATIS: sobras, 13.892 en 2 d.
+- Cuesta de enero 2027: Bolsinomía 190, Cuentos de la Lechera 113 (hueco).
+
+**Ideas**
+1. **Largo — «Roscones del súper del peor al mejor 2027»** (antes del 5/1).
+2. **Short + largo — «Tu nómina de enero 2027»**.
+3. **Reel de Pepa — «Sobras de Nochevieja»**, sin pedir comentarios.
+
+**Mejora aplicable:** veredicto negativo en el segundo 0 («7 suspensos») y capítulos con nombre propio cada 30–60 s.
+
 ## 26/12/2026 (mañana)
 
 **Ejemplos (datos públicos, 26/12/2026)**
