@@ -2,6 +2,19 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 26/12/2026 (mañana)
+
+**Ejemplos (datos públicos, 26/12/2026)**
+- NiRegalado: 12 roscones según la OCU, 23.368 en 2 d (9:20); ChicoGamerr: todos los roscones de Mercadona, 16.669 en 13 h; Detrás de la Etiqueta: 486.556 (31:21) y serie «evitar / merece la pena» con 2–4 mil.
+- Cuesta de enero 2027: vídeos de 97–113 visitas en España.
+
+**Ideas**
+1. **Largo — «Roscones del súper del peor al mejor 2027»** (antes del 5/1).
+2. **Short + largo — «Tu nómina de enero 2027»**, tres sueldos.
+3. **Reel de Pepa — «Sobras de Nochevieja»**, sin pedir comentarios.
+
+**Mejora aplicable:** título «X que deberías evitar y X que merecen tu dinero» (serie repetible de Detrás de la Etiqueta).
+
 ## 25/12/2026 (tarde)
 
 **Ejemplos (datos públicos, 25/12/2026)**
