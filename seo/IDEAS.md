@@ -2,6 +2,19 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 28/12/2026 (tarde)
+
+**Ejemplos (datos públicos, 28/12/2026)**
+- NiRegalado: 12 roscones según la OCU, 317.217 en 5 d (9:20); Cunisimo: 32.291 en 23 h; ChicoGamerr: Mercadona, 50.026 en 3 d.
+- Nómina enero 2027: máximo 4.707 (Vida por Niveles); resto de 16 a 2.683 (hueco).
+
+**Ideas**
+1. **Largo — «Roscones del súper del peor al mejor 2027»** (antes del 5/1).
+2. **Short + largo — «Tu nómina de enero 2027»** por niveles de sueldo.
+3. **Reel de Pepa — «Sobras de Nochevieja: 2 h fuera de la nevera»**, sin pedir comentarios.
+
+**Mejora aplicable:** capítulos con nombre propio cada 30–60 s y veredicto en el primer capítulo.
+
 ## 28/12/2026 (mañana)
 
 **Ejemplos (datos públicos, 28/12/2026)**
