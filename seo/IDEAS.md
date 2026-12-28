@@ -2,6 +2,19 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 28/12/2026 (mañana)
+
+**Ejemplos (datos públicos, 28/12/2026)**
+- NiRegalado: 12 roscones según la OCU, 293.733 en 4 d (9:20); ALDI España: Short «TOP 3 roscones», 667.162 (0:26); ChicoGamerr: Mercadona, 48.296 en 2 d; Cunisimo: 24.851 en 10 h.
+- Detrás de la Etiqueta: serie «X que evitar y 6 que merecen tu dinero», 2,6–4,1 mil por vídeo. Nómina/cuesta de enero 2027: hueco (5–334 visitas).
+
+**Ideas**
+1. **Largo — «Roscones del súper del peor al mejor 2027»** (antes del 5/1).
+2. **Short + largo — «Tu nómina de enero 2027»**.
+3. **Reel de Pepa — «Sobras de Nochevieja: 2 h y 74 °C»**, sin pedir comentarios.
+
+**Mejora aplicable:** Short «TOP 3» de 25–30 s enlazado al largo.
+
 ## 27/12/2026 (tarde)
 
 **Ejemplos (datos públicos, 27/12/2026)**
