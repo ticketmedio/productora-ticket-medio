@@ -4013,6 +4013,13 @@
       "createdAt": "2026-12-29T06:32:35.521Z"
     },
     {
+      "fecha": "2026-12-29",
+      "clave": "mercado-tarde",
+      "titulo": "Roscones del súper siguen al alza (58 mil en 1 día) y la nómina de enero sigue vacía",
+      "texto": "## Lo más importante\n- **Roscones del súper siguen siendo el tema caliente**: Cunisimo, 7 roscones, **57.982** en 1 d (33:05); ChicoGamerr, Mercadona, **54.072** en 4 d (9:04). Ventana hasta el 5/1.\n- **«Nómina enero 2027» sigue casi vacío**: máximo **2.693** (Promesa Cumplida, 6:08); el resto entre 69 y 409. Y «cuesta de enero 2027»: máximo 390 (hueco).\n- **Pepa**: la AESAN resume las sobras en «2 horas» fuera de la nevera (Moncloa, 23/12) y 3–4 días a menos de 4 °C (elDiario.es): tema de Nochevieja con respaldo oficial.\n\n## YouTube: lo que está funcionando\n- Cunisimo: «PROBAMOS 7 ROSCONES DE REYES DE SUPERMERCADO… ¿CUÁL ES EL MEJOR?», **57.982** en 1 d, 33:05.\n- ChicoGamerr: «Probé TODOS los roscones de Reyes de MERCADONA… y SOLO UNO ganó», **54.072** en 4 d, 9:04 (título de veredicto con marca).\n- Súper barato: La Blue Kombi, cesta en España, **80.113** (hace 8 m); los vídeos de «súper más barato 2026» recientes hacen 23–373 (hueco).\n- Nota: `yt_video.py` falló hoy (proxy 403 a google.com), no hay picos de ritmo de los ejemplos.\n\n## Instagram y Facebook\n- Búsqueda web sin datos de Reels ni de tendencias de plataforma esta semana; no invento ninguno.\n\n## TikTok\n- Sin datos públicos verificables hoy.\n\n## Lo nuestro hoy (cifras públicas)\n- Últimos vídeos de @TicketMedio: Lotería de Navidad **29**; Cepsa **10**; súper más barato **8**; Hacendado **3**; Amazon devoluciones **9**; Ryanair **1**; luz **4**; Lidl **9**; El Corte Inglés **8**; Zara **20**; Mercadona **17**. Suscriptores: no legibles hoy.\n\n## Ideas para nosotros\n- **Largo**: «Roscones del súper del peor al mejor 2027» (antes del 5/1).\n- **Short + largo**: «Tu nómina de enero 2027» por niveles de sueldo.\n- **Reel de Pepa**: «Sobras de Nochevieja: 2 h fuera de la nevera» (AESAN), sin pedir comentarios.\n- Mejora: veredicto con marca en el título y primer dato en los 3 primeros segundos.\n\n## Para ti\n- Nada. Aviso técnico: `yt_video.py` no pudo conectar (proxy de la nube); el resto de datos se verificó.",
+      "createdAt": "2026-12-29T18:03:33.807Z"
+    },
+    {
       "fecha": "2026-12-28",
       "clave": "mercado-manana",
       "titulo": "Roscones del súper siguen en alza (293 mil) y «nómina enero 2027» sigue sin dueño",
