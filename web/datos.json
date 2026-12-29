@@ -3993,6 +3993,13 @@
   ],
   "informes": [
     {
+      "fecha": "2026-12-29",
+      "clave": "mercado-manana",
+      "titulo": "Roscones del súper y nómina de enero siguen siendo el hueco",
+      "texto": "## Lo más importante\n- **Roscones del súper** siguen arriba antes de Reyes: NiRegalado «12 roscones del PEOR al MEJOR según la OCU» **353.470** visitas en 5 d (9:20); ChicoGamerr (Mercadona) **53.149** en 3 d; Cunisimo **51.332** en 1 d. Ventana hasta el 5/1.\n- **Nómina enero 2027** sigue siendo hueco: el máximo es **2.686** (Promesa Cumplida, por niveles de sueldo: 1.221/1.500/2.000 €); el resto, entre 13 y 408.\n- **Instagram**: desde el 2/12 el contenido realista de IA sin etiqueta queda fuera de recomendaciones (fuentes de blogs, sin confirmar con Meta). Pepa ya declara que es animación con IA.\n\n## YouTube: lo que está funcionando\n- «Cuesta de enero: 10 productos que deberías comprar hoy» (El Súper y la Cocina sin Filtro): **26.078** en 2 sem. (17:53).\n- «Cuesta de enero 2027» de Bolsinomía: 390 en 4 d (7:30): poca competencia.\n- Comparativas «peor a mejor» con veredicto en el título siguen siendo el formato dominante.\n- No se pudo ejecutar yt_video.py (sin «momentos más vistos»): YouTube bloqueado por el proxy en esta sesión.\n\n## Instagram y Facebook\n- Solo búsqueda web: tema de temporada fuerte = sobras de Nochevieja/Navidad (AESAN: máx. **2 h** fuera de la nevera, recalentar a **70 °C** 2 min, recipientes pequeños, pescado primero). No he podido confirmar Reels concretos que lo trabajen.\n\n## TikTok\n- Sin novedad verificada de diciembre; TikTok deja sugerir o bloquear palabras clave de sus vídeos (cambio de mayo, fuente secundaria).\n\n## Lo nuestro hoy (cifras públicas)\n- Últimos vídeos de @TicketMedio: Lotería de Navidad **29**, Cepsa 8, súper más barato 8, Hacendado 3, Amazon devoluciones 9, Ryanair 1. Sin cambios relevantes frente al informe anterior; la tracción sigue siendo mínima.\n\n## Ideas para nosotros\n- **Largo:** «Roscones del súper del peor al mejor 2027» (antes del 5/1).\n- **Short + largo:** «Tu nómina de enero 2027» por niveles de sueldo.\n- **Reel de Pepa:** «Sobras de Nochevieja: 2 h fuera de la nevera», sin pedir comentarios.\n- Mejora: veredicto con marca en el título y primer dato en los 3 primeros segundos.\n\n## Para ti\n- Nada urgente. Aviso: en esta sesión yt_video.py y algunas búsquedas fallaron por el proxy de red; el informe usa solo lo verificado.",
+      "createdAt": "2026-12-29T05:10:03.368Z"
+    },
+    {
       "fecha": "2026-12-28",
       "clave": "mercado-manana",
       "titulo": "Roscones del súper siguen en alza (293 mil) y «nómina enero 2027» sigue sin dueño",
