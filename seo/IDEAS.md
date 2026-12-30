@@ -2,6 +2,19 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 30/12/2026 (tarde)
+
+**Ejemplos (datos públicos, 30/12/2026)**
+- Detrás de la Etiqueta: 10 roscones del peor al mejor, 513.897 (31:21); NiRegalado: 12 roscones según la OCU, 384.283 en 7 d (9:20); Cunisimo: 76.954 en 2 d.
+- Nómina enero 2027: máximo 2.695 (Promesa Cumplida); cuesta de enero 2027: máximo 24.983 (El Economista, 1:33).
+
+**Ideas**
+1. **Largo — «Roscones del súper del peor al mejor 2027»** (antes del 5/1).
+2. **Short + largo — «Cuesta de enero 2027»** con cifras oficiales.
+3. **Reel de Pepa — «Sobras de Nochevieja: 2 h fuera de la nevera»** (AESAN), sin pedir comentarios.
+
+**Mejora aplicable:** veredicto en cada capítulo y primer dato en los 3 primeros segundos.
+
 ## 30/12/2026 (mañana)
 
 **Ejemplos (datos públicos, 30/12/2026)**
