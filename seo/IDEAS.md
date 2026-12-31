@@ -2,6 +2,19 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 31/12/2026 (mañana)
+
+**Ejemplos (datos públicos, 31/12/2026)**
+- Detrás de la Etiqueta: 10 roscones del peor al mejor, 515.850 (31:21); NiRegalado: 12 roscones según la OCU, 390.433 en 7 d (9:20); ChicoGamerr: roscones Mercadona, 57.779 en 5 d.
+- Cuesta de enero 2027: máximo 6.516 (El Rincón del Gas, TUR +11 %); sobras de Nochevieja: máximo 4.375 (Todo Noticias).
+
+**Ideas**
+1. **Largo — «Roscones del súper del peor al mejor 2027»** (antes del 5/1).
+2. **Short + largo — «Cuesta de enero 2027»** con cifras oficiales.
+3. **Reel de Pepa — «Sobras de Nochevieja: 2 h fuera de la nevera»**, sin pedir comentarios.
+
+**Mejora aplicable:** primer dato en los 3 primeros segundos y veredicto en el primer capítulo.
+
 ## 30/12/2026 (tarde)
 
 **Ejemplos (datos públicos, 30/12/2026)**
