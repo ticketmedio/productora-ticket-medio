@@ -2,6 +2,19 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 01/01/2027 (tarde)
+
+**Ejemplos (datos públicos, 01/01/2027)**
+- NiRegalado: 12 roscones según la OCU, 395.707 en 9 d (9:20); Detrás de la Etiqueta: 517.922 (31:21); Cunisimo: 98.262 en 4 d; NiRegalado: «qué lleva de verdad el roscón del súper», 6.054 en 1 d (8:37).
+- Cuesta de enero 2027: sin vídeo con tracción pública hoy (hueco).
+
+**Ideas**
+1. **Largo — «Roscones del súper del peor al mejor 2027»** (antes del 5/1).
+2. **Short + largo — «Cuesta de enero 2027»** con cifras oficiales.
+3. **Reel de Pepa — «Sobras de Nochevieja: 2 h fuera de la nevera»**, sin pedir comentarios.
+
+**Mejora aplicable:** veredicto en el primer capítulo y marca conocida en el título. (yt_video.py falló: proxy 403.)
+
 ## 01/01/2027 (mañana)
 
 **Ejemplos (datos públicos, 01/01/2027)**

@@ -40,3 +40,6 @@ Sin estadísticas privadas de Pepa el orden no cambia. Canal de Ticket Medio: la
 
 ## Revisión 25/12/2026 (viernes, tarde)
 Sin estadísticas privadas de Pepa el orden no cambia. Canal de Ticket Medio: largo de Lotería en 29 visualizaciones. Opción 1 sigue primera (roscones 483 mil, hueco en cuesta de enero); la opción 2 gana apoyo con sobras de Navidad (12.141 y 1.303 visualizaciones).
+
+## Revisión 01/01/2027 (viernes, tarde)
+Sin estadísticas privadas de Pepa el orden no cambia. Canal de Ticket Medio: largos entre 1 y 30 visualizaciones. Los roscones del súper (395–518 mil) refuerzan la opción 1 (comparativas con veredicto sobre marcas conocidas).
