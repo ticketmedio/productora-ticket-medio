@@ -2,6 +2,19 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 01/01/2027 (mañana)
+
+**Ejemplos (datos públicos, 01/01/2027)**
+- NiRegalado: 12 roscones según la OCU, 394.266 en 8 d (9:20); Detrás de la Etiqueta: 517.258 (31:21).
+- Empresas Con Luis: Mercadona reparte 1.300 millones, 18.965 en 19 h (18:39); Sello: no compres en estos 7 supermercados en 2027, 26.827 (32:48).
+
+**Ideas**
+1. **Largo — «Roscones del súper del peor al mejor 2027»** (antes del 5/1).
+2. **Short + largo — «Cuesta de enero 2027»** con cifras oficiales.
+3. **Reel de Pepa — «Sobras de Nochevieja: 2 h fuera de la nevera»**, sin pedir comentarios.
+
+**Mejora aplicable:** veredicto en los 3 primeros segundos y título de sospecha sobre una marca conocida. (yt_video.py no funcionó hoy: proxy 403.)
+
 ## 31/12/2026 (tarde)
 
 **Ejemplos (datos públicos, 31/12/2026)**
