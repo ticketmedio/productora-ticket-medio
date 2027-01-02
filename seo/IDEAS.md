@@ -2,6 +2,19 @@
 
 Las añade la rutina diaria (seo/RUTINA_DIARIA.md, «Vigilancia de ideas»), las más nuevas arriba. Solo datos públicos: se copia lo que funciona (tema, formato, gancho), nunca guiones ni imágenes ajenas.
 
+## 02/01/2027 (mañana)
+
+**Ejemplos (datos públicos, 02/01/2027)**
+- NiRegalado: 12 roscones según la OCU, 397.941 en 9 d (9:20); Detrás de la Etiqueta: 519.552 (31:21); Cunisimo: 104.371 en 5 d.
+- Cuesta de enero 2027: El Profesor Millonario 3.814 (7:50); Grupo Fórmula (México) 139.202.
+
+**Ideas**
+1. **Largo — «Roscones del súper del peor al mejor 2027»** (antes del 5/1).
+2. **Short + largo — «Cuesta de enero 2027»** con cifras oficiales.
+3. **Reel de Pepa — «Sobras de Nochevieja: 2 h fuera de la nevera»**, sin pedir comentarios.
+
+**Mejora aplicable:** veredicto en los 3 primeros segundos y título de sospecha sobre una marca conocida. (yt_video.py falló: proxy 403.)
+
 ## 01/01/2027 (tarde)
 
 **Ejemplos (datos públicos, 01/01/2027)**
